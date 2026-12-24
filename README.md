@@ -44,6 +44,7 @@ The screens show sample data. Client code stays private, and I'm happy to walk y
 - [**abbas-skills**](https://github.com/SyedMuhammedAbbas/abbas-skills): the working rules I give my own AI tools, covering tests, reviews, estimates and plain writing.
 - [**deskhand**](https://github.com/SyedMuhammedAbbas/deskhand): hold two keys, say a task, and Claude does it on your Mac while you watch every step.
 - [**claude-profiles**](https://github.com/SyedMuhammedAbbas/claude-profiles): two Claude accounts open side by side on one Mac.
+- [**scale-ready**](https://github.com/SyedMuhammedAbbas/scale-ready): asks plain questions about your app, then writes a plan so it holds up when real users arrive.
 - [**todaydesk**](https://github.com/SyedMuhammedAbbas/todaydesk): a one-screen daily planner that only shows you today.
 
 ## And for fun, games
