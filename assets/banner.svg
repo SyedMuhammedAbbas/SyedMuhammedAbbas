@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" role="img" aria-label="Every lead answered. Nothing sent without a yes. A missed call becomes a text back, a person approves it, and the job is booked.">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.h{font-size:58px;font-weight:700;letter-spacing:-1.5px;fill:#f6f1e4}
+.n{font-size:23px;font-weight:600;fill:#f6f1e4}
+.s{font-size:18px;fill:#a9bdb3}
+.c{fill:#1b3a31;stroke:#37604f;stroke-width:2}
+.r{fill:none;stroke:#ffb547;stroke-width:3;opacity:0;animation:lit 8s infinite}
+.r2{animation-delay:2s}.r3{animation-delay:4s}.r4{animation-delay:6s}
+.dot{fill:#ffb547;animation:go 8s infinite}
+@keyframes lit{0%{opacity:0}3%,20%{opacity:1}27%,100%{opacity:0}}
+@keyframes go{0%,18%{transform:translateX(0)}25%,43%{transform:translateX(296px)}50%,68%{transform:translateX(592px)}75%,95%{transform:translateX(888px)}100%{transform:translateX(888px);opacity:0}}
+@media (prefers-reduced-motion:reduce){.r,.dot{animation:none}.r3{opacity:1}}
+</style>
+<rect width="1280" height="420" rx="20" fill="#11261f"/>
+<text class="h" x="64" y="104">Every lead answered.</text>
+<text class="h" x="64" y="170" style="fill:#ffb547">Nothing sent without a yes.</text>
+<path d="M196 238H1084" stroke="#37604f" stroke-width="2" stroke-dasharray="3 8"/>
+<circle class="dot" cx="196" cy="238" r="9"/>
+<g><rect class="c" x="64" y="264" width="264" height="100" rx="12"/><rect class="r" x="64" y="264" width="264" height="100" rx="12"/><text class="n" x="88" y="307">Missed call</text><text class="s" x="88" y="338">After hours, no one free</text></g>
+<g><rect class="c" x="360" y="264" width="264" height="100" rx="12"/><rect class="r r2" x="360" y="264" width="264" height="100" rx="12"/><text class="n" x="384" y="307">Reply drafted</text><text class="s" x="384" y="338">With the job details</text></g>
+<g><rect class="c" x="656" y="264" width="264" height="100" rx="12"/><rect class="r r3" x="656" y="264" width="264" height="100" rx="12"/><text class="n" x="680" y="307">You say yes</text><text class="s" x="680" y="338">Or change it, or stop it</text></g>
+<g><rect class="c" x="952" y="264" width="264" height="100" rx="12"/><rect class="r r4" x="952" y="264" width="264" height="100" rx="12"/><text class="n" x="976" y="307">Job booked</text><text class="s" x="976" y="338">On the calendar, logged</text></g>
+</svg>
