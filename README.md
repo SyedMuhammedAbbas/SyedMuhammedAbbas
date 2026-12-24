@@ -42,6 +42,8 @@ The screens show sample data. Client code stays private, and I'm happy to walk y
 
 - [**claude-agent-factory**](https://github.com/SyedMuhammedAbbas/claude-agent-factory): builder, reviewer, tester and security agents for Claude Code, plus the gate that stops them pushing without permission.
 - [**abbas-skills**](https://github.com/SyedMuhammedAbbas/abbas-skills): the working rules I give my own AI tools, covering tests, reviews, estimates and plain writing.
+- [**deskhand**](https://github.com/SyedMuhammedAbbas/deskhand): hold two keys, say a task, and Claude does it on your Mac while you watch every step.
+- [**claude-profiles**](https://github.com/SyedMuhammedAbbas/claude-profiles): two Claude accounts open side by side on one Mac.
 - [**todaydesk**](https://github.com/SyedMuhammedAbbas/todaydesk): a one-screen daily planner that only shows you today.
 
 ## And for fun, games
